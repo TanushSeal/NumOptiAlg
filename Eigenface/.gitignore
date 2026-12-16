@@ -1,0 +1,3 @@
+.venv/
+cat_photos_raw/
+__pycache__/
